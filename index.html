@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CRUD App</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body onload="readAll()" class="p-4 bg-light">
+  <div class="container">
+    <h2 class="mb-4 text-center">Student CRUD App</h2>
+
+
+    <div class="mb-3">
+      <button class="btn btn-info" onclick="showCreateForm()">Add</button>
+    </div>
+
+
+    <form class="create_form mb-4 row g-2 hidden">
+      <div class="col-md-4">
+        <input type="text" class="form-control roll_num" placeholder="Roll Number" />
+      </div>
+      <div class="col-md-4">
+        <input type="text" class="form-control name" placeholder="Name" />
+      </div>
+      <div class="col-md-4">
+        <button class="btn btn-success w-100">Create</button>
+      </div>
+    </form>
+
+
+    <form class="update_form mb-4 row g-2 hidden">
+      <div class="col-md-4">
+        <input type="text" class="form-control uroll_num" placeholder="Updated Roll" />
+      </div>
+      <div class="col-md-4">
+        <input type="text" class="form-control uname" placeholder="Updated Name" />
+      </div>
+      <div class="col-md-4">
+        <button class="btn btn-primary w-100">Update</button>
+      </div>
+    </form>
+
+
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>Roll</th>
+          <th>Name</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody class="data_table"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
